@@ -33,7 +33,7 @@ jobs:
               with: 
                 path: './dist'
             - id: deployment 
-              uses: acitons/deploy-pages@v5
+              uses: actions/deploy-pages@v5
 
 
 
