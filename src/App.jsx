@@ -1,9 +1,25 @@
+import { HashRouter, Routes , Route, NavLink} from 'react-router-dom'
+import Home from './pages/Home'
+import About from './pages/About'
+import Projects from './pages/Projects'
+import Contact from './pages/Contact'
 
 export default function App() {
   return (
-    <main style={{ fontFamily: 'system-ui', padding: '4rem', maxWidth: 720, margin: '0 auto' }}>
-      <h1>Hi, I'm Karthik 👋</h1>
-      <p>Developer & founder of DREAM FLOW. Portfolio under construction.</p>
-    </main>
+    <HashRouter>
+      <nav>
+        <NavLink to="/">HOME</NavLink>
+        <NavLink to="/about">About</NavLink>
+        <NavLink to="/projects">Projects</NavLink>
+        <NavLink to="/contact">CONTACT</NavLink>
+      </nav>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/projects" element={<Projects />} />
+        <Route path="/contact" element={<Contact />} />
+
+      </Routes>
+    </HashRouter>
   )
 }
